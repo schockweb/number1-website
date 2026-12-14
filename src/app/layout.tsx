@@ -5,8 +5,8 @@ import AuthProvider from "@/components/AuthProvider";
 import ConstructionBanner from "@/components/ConstructionBanner";
 
 export const metadata: Metadata = {
-  title: "Number1 | High-End Digital Solutions",
-  description: "Experience the next era of digital excellence with Number1 — your premier AI employee.",
+  title: "Number1.Studios | Legacy systems & custom websites",
+  description: "Number1.Studios designs and develops systems for companies with legacy systems, and builds custom websites.",
   icons: {
     icon: '/favicon.ico',
   },

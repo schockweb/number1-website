@@ -13,7 +13,7 @@ export default function ConstructionBanner() {
       }}
     >
       <span>
-        🚧 This website is currently under construction. For enquiries, reach out at{' '}
+        Need a system or website built? Email me at{' '}
         <a
           href="mailto:schockweb@gmail.com"
           style={{ color: '#EA580C', textDecoration: 'underline', fontWeight: 800 }}
