@@ -52,7 +52,7 @@ export default function LandingPage() {
       <section id="services" style={section}>
         <div style={eyebrow}>What I do</div>
         <h2 style={h2}>Two kinds of work</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(300px, 100%), 1fr))', gap: '1.5rem' }}>
           {services.map((s) => (
             <div key={s.title} style={{ border: '1px solid #E5E5E5', borderRadius: 20, padding: '2rem' }}>
               <h3 style={{ fontSize: '1.4rem', fontWeight: 800, letterSpacing: '-0.02em', marginBottom: '1rem' }}>{s.title}</h3>
@@ -71,7 +71,7 @@ export default function LandingPage() {
       <section id="work" style={{ ...section, paddingTop: 0 }}>
         <div style={eyebrow}>Previous work</div>
         <h2 style={h2}>Selected projects</h2>
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1.5rem' }}>
+        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(280px, 100%), 1fr))', gap: '1.5rem' }}>
           {work.map((w, i) => {
             const card = (
               <div style={{ height: '100%', background: '#F7F7F7', borderRadius: 20, padding: '1.75rem', border: w.placeholder ? '2px dashed #D4D4D4' : '1px solid #EEE' }}>
