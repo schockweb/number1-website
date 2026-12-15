@@ -1,12 +1,11 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { LanguageProvider } from "@/components/LanguageProvider";
 import AuthProvider from "@/components/AuthProvider";
 import ConstructionBanner from "@/components/ConstructionBanner";
 
 export const metadata: Metadata = {
-  title: "Number1 | High-End Digital Solutions",
-  description: "Experience the next era of digital excellence with Number1 — your premier AI employee.",
+  title: "Number1.Studios | Legacy systems & custom websites",
+  description: "Number1.Studios designs and develops systems for companies with legacy systems, and builds custom websites.",
   icons: {
     icon: '/favicon.ico',
   },
@@ -25,11 +24,12 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
       </head>
       <body className="font-sans antialiased" suppressHydrationWarning>
-        <AuthProvider>
-          <LanguageProvider>
-            {children}
-            <ConstructionBanner />
-          </LanguageProvider>
+        {/* The older pages are hidden for launch (see src/proxy.ts), but they
+            are still built, and their useSession() calls need this provider.
+            session={null} keeps it from calling the hidden sign-in API. */}
+        <AuthProvider session={null}>
+          {children}
+          <ConstructionBanner />
         </AuthProvider>
       </body>
     </html>
