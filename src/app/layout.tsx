@@ -1,7 +1,5 @@
 import type { Metadata } from "next";
 import "./globals.css";
-import { LanguageProvider } from "@/components/LanguageProvider";
-import AuthProvider from "@/components/AuthProvider";
 import ConstructionBanner from "@/components/ConstructionBanner";
 
 export const metadata: Metadata = {
@@ -25,12 +23,10 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Syne:wght@400..800&display=swap" rel="stylesheet" />
       </head>
       <body className="font-sans antialiased" suppressHydrationWarning>
-        <AuthProvider>
-          <LanguageProvider>
-            {children}
-            <ConstructionBanner />
-          </LanguageProvider>
-        </AuthProvider>
+        {/* The sign-in and language providers belonged to the older pages,
+            which are hidden for launch (see src/proxy.ts). */}
+        {children}
+        <ConstructionBanner />
       </body>
     </html>
   );
